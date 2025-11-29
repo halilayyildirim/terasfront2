@@ -1,0 +1,22 @@
+import React from 'react';
+import { ScrollView } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+
+import ProfileTop from '@/components/profile/profile/profiletop';
+import ProfileBottom from '@/components/profile/profile/profilebottom';
+
+export default function Profile() {
+    return (
+        <SafeAreaView className="flex-1 bg-[#F2F2F2]" edges={['top', 'left', 'right']}>
+            <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
+
+                {/* Üst Kısım: Profil Bilgileri */}
+                <ProfileTop />
+
+                {/* Alt Kısım: Sponsorluk ve Etkinlik Detayı Tabları */}
+                <ProfileBottom />
+
+            </ScrollView>
+        </SafeAreaView>
+    );
+}
